@@ -1,0 +1,843 @@
+<!doctype html>
+<html lang="en">
+
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nayiee and Linghe Wedding</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" 
+    crossorigin="anonymous">
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sacramento&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+
+    <!-- simplyCountdown -->
+    <link rel="stylesheet" href="countdown/simplyCountdown.theme.default.css" />
+    <script src="countdown/simplyCountdown.min.js"></script>
+
+    <!-- bootstrap icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.10.5/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+
+  <body>
+
+    <section id="hero" class="hero w-100 h-100 p-3 mx-auto text-center d-flex 
+    justify-content-center align-items-center text-white">
+        <main>
+            <h4>Kepada <span>Bapak/Ibu/Saudara/i,</span></h4>
+            <h1>Nayiee & Linghe</h1>
+            <p>Akan melangsungkan pernikahan dalam:</p>
+            <div class="simply-countdown"></div>
+            <a href="#undangan" class="btn btn-lg mt-4" onclick="enableScroll()">Lihat Undangan</a>
+        </main>
+    </section>
+
+
+  <nav class="navbar navbar-expand-md bg-transparent sticky-top mynavbar">
+  <div class="container">
+    <a class="navbar-brand" href="#">Nalinghe</a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" 
+    aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Nalinghe</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <div class="navbar-nav ms-auto">
+        <a class="nav-link" href="#home">Home</a>
+        <a class="nav-link" href="#info">Info</a>
+        <a class="nav-link" href="#story">Story</a>
+        <a class="nav-link" href="#gallery">Gallery</a>
+        <a class="nav-link" href="#rsvp">RSVP</a>
+        <a class="nav-link" href="#gifts">Gifts</a>
+       
+      </div>
+
+      </div>
+    </div>
+  </div>
+</nav>
+
+<section id="home" class="home">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-8 text-center">
+        <h2>Welcome to Our Wedding</h2>
+        <h3>We are excited to share our special day with you at
+           25 Maret 2026</h3>
+        <p>Karena cinta telah menemukan jalannya, kami ingin berbagi momen bahagian ini dengan anda. Dengan segala hormat, kami bermaksud untuk mengundang Bapak/Ibu, saudara/i,
+          untuk hadir pada acara pernikahan kami yang akan diselenggarakan pada:</p>
+        </p>
+      </div>
+      <div class="row couple mt">
+      <div class="col-lg-6">
+          <div class="row">
+            <div class="col-8 text-end">
+              <h3>Linghe</h3>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium repudiandae tempore dicta, ad quis incidunt ullam natus est expedita laudantium ipsam aliquam magni ex culpa, vitae iure? Itaque, illo id.</p>
+              <p>Putra dari bapak Zhang Lorem<br> dan <br> Ibu Zhang Do-Hee</p>
+              <p>China Daratan</p>
+            </div>
+            <div class="col-4">
+              <img src="img/ling1.jpeg" alt="Linghe" class="img-responsive rounded-canister">
+            </div>
+          </div>
+        </div>
+
+       <span class="heart"><i class="bi bi-balloon-heart"></i></span> 
+
+      <div class="col-lg-6">
+        <div class="row">
+            <div class="col-4">
+              <img src="img/girl1.jpeg" alt="Nara" class="img-responsive rounded-canister">
+            </div>
+            <div class="col-8">
+              <h3>Nayiee</h3>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium repudiandae tempore dicta, ad quis incidunt ullam natus est expedita laudantium ipsam aliquam magni ex culpa, vitae iure? Itaque, illo id.</p>
+              <p>Putri dari bapak Zhang Chen<br> dan <br> Ibu Zhang Yu-Hee</p>
+              <p>China Lautan</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="info" class="info">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-7 col-12 text-center">
+        <h2>Informasi Acara</h2>
+        <p class="alamat">Alamat: Griya Gede Dawan Klod. <br>Jl. Sawo Kabeh Griya, Dawan Klod, Kec. Dawan, Kabupaten Klungkung, Bali.</p>
+        <a href="https://maps.app.goo.gl/xooF2Qb7misJjGyx7" target="_blank" class="btn btn-light btn-sm my-4">Klik untuk membuka peta</a>
+        <p class="description">Diharapkan untuk tidak salah alamat dan tanggal. Manakala tiba di tempat tujuan namun
+          tidak ada tanda-tanda sedang dilangsungkan pernikahan, boleh jadi anda salah jadwal atau salah tempat.</p>
+      </div>
+
+      <div class="col-md-5 col-12 d-flex justify-content-center">
+        <div class="card reception-card text-center text-bg-light">
+          <div class="card-header">Resepsi</div>
+          <div class="card-body">
+            <div class="row justify-content-center">
+              <div class="col-6 col-md-6">
+                <i class="bi bi-clock d-block"></i>
+                <span>15.00(WITA) - Selesai</span>
+              </div>
+              <div class="col-6 col-md-6">
+                <i class="bi bi-calendar-event d-block"></i>
+                <span>25 Maret 2026</span>
+              </div>
+            </div>
+          </div>
+          <div class="card-footer">
+            Dihmohon untuk tetap menjaga suasana yang kondusif, khidmat dan khusyu selama seluruh prosesi acara pernikahan berlangsung.
+          </div>
+        </div>
+      </div>
+    </div>
+    
+  </div>
+</section>
+
+<section id="story" class="story">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-8 col-10 text-center">
+        <span>Story Time</span>
+        <h2>Story to History</h2>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Fugit libero dolorem cum nulla voluptatum, quisquam, assumenda reiciendis nisi est pariatur rem saepe repellendus sequi eos quis vel enim nihil illo. </p>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="col">
+        <ul class="timeline">
+          <li>
+            <div class="timeline-image" style="background-image: url(img/taman.jpg);"></div>
+            <div class="timeline-panel">
+              <div class="timeline-heading">
+              <h3>How We Meet</h3>
+              <span>1 juni 2023</span>
+              </div>
+              <div class="timeline-body">
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. A, repellendus nulla. Excepturi facilis perspiciatis aliquam!</p>
+              </div>
+            </div>
+          </li>
+          <li class="timeline-inverted">
+            <div class="timeline-image" style="background-image: url(img/festifal.jpg);"></div>
+            <div class="timeline-panel">
+              <div class="timeline-heading">
+              <h3>First Date</h3>
+              <span>25 Desember 2024</span>
+              </div>
+              <div class="timeline-body">
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. A, repellendus nulla. Excepturi facilis perspiciatis aliquam!</p>
+              </div>
+            </div>
+          </li>
+            <li>
+            <div class="timeline-image" style="background-image: url(img/Danau.jpg);"></div>
+            <div class="timeline-panel">
+              <div class="timeline-heading">
+              <h3>Engagement</h3>
+              <span>25 Desember 2025</span>
+              </div>
+              <div class="timeline-body">
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. A, repellendus nulla. Excepturi facilis perspiciatis aliquam!</p>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="gallery" class="gallery">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-8 col-10 text-center">
+      <span>Our Gallery</span>
+      <h2>Memories</h2>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum numquam voluptatem blanditiis, odit quisquam sed.</p>
+      </div>
+    </div>
+
+    <!-- Gallery Carousel -->
+    <div class="row justify-content-center mt-5 mb-5">
+      <div class="col-lg-8 col-md-10 col-12">
+        <div class="gallery-carousel">
+          <div class="carousel-container">
+            <img src="img/gallery/ft1.jpg" alt="Gallery 1" class="carousel-image active">
+            <img src="img/gallery/ft2.jpg" alt="Gallery 2" class="carousel-image">
+            <img src="img/gallery/ft3.jpg" alt="Gallery 3" class="carousel-image">
+            <img src="img/gallery/ft4.jpg" alt="Gallery 4" class="carousel-image">
+            <img src="img/gallery/ft5.jpg" alt="Gallery 5" class="carousel-image">
+            <img src="img/gallery/ft6.jpg" alt="Gallery 6" class="carousel-image">
+            <img src="img/gallery/ft7.jpg" alt="Gallery 7" class="carousel-image">
+            <img src="img/gallery/ft8.jpg" alt="Gallery 8" class="carousel-image">
+            <img src="img/gallery/ft9.jpg" alt="Gallery 9" class="carousel-image">
+            <img src="img/gallery/ft10.jpg" alt="Gallery 10" class="carousel-image">
+            <img src="img/gallery/ft11.jpg" alt="Gallery 11" class="carousel-image">
+            <img src="img/gallery/ft12.jpg" alt="Gallery 12" class="carousel-image">
+          </div>
+          
+          <!-- Navigation Buttons -->
+          <button class="carousel-btn prev-btn" onclick="prevPhoto()">
+            <i class="bi bi-chevron-left"></i>
+          </button>
+          <button class="carousel-btn next-btn" onclick="nextPhoto()">
+            <i class="bi bi-chevron-right"></i>
+          </button>
+
+          <!-- Indicators -->
+          <div class="carousel-indicators">
+            <span class="indicator active" onclick="currentPhoto(0)"></span>
+            <span class="indicator" onclick="currentPhoto(1)"></span>
+            <span class="indicator" onclick="currentPhoto(2)"></span>
+            <span class="indicator" onclick="currentPhoto(3)"></span>
+            <span class="indicator" onclick="currentPhoto(4)"></span>
+            <span class="indicator" onclick="currentPhoto(5)"></span>
+            <span class="indicator" onclick="currentPhoto(6)"></span>
+            <span class="indicator" onclick="currentPhoto(7)"></span>
+            <span class="indicator" onclick="currentPhoto(8)"></span>
+            <span class="indicator" onclick="currentPhoto(9)"></span>
+            <span class="indicator" onclick="currentPhoto(10)"></span>
+            <span class="indicator" onclick="currentPhoto(11)"></span>
+            <span class="indicator" onclick="currentPhoto(12)"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+<div class="row row-cols-md-3 row-cols-sm-2 row-cols-1 justify-content-center">
+  <div class="col mt-3 gallery-item">
+  <a href="img/gallery/ft1.jpg" data-toggle="lightbox" data-caption="Nayiee and Linghe" data-gallery="mygallery">
+    <img src="img/gallery/Thumbnail/foto1.jpg" alt="Nayiee and Linghe1" class="img-fluid w-100 rounded"> 
+  </a>
+
+  </div>
+  <div class="col mt-3 gallery-item">
+  <a href="img/gallery/ft2.jpg" data-toggle="lightbox" data-caption="Nayiee and Linghe" data-gallery="mygallery">
+    <img src="img/gallery/Thumbnail/foto2.jpg" alt="Nayiee and Linghe" class="img-fluid w-100 rounded">
+  </a>
+
+  </div>
+  <div class="col mt-3 gallery-item">
+  <a href="img/gallery/ft3.jpg" data-toggle="lightbox" data-caption="Nayiee and Linghe" data-gallery="mygallery">
+    <img src="img/gallery/Thumbnail/foto3.jpg" alt="Nayiee and Linghe" class="img-fluid w-100 rounded">
+  </a>
+
+  </div>
+  <div class="col mt-3 gallery-item">
+  <a href="img/gallery/ft4.jpg" data-toggle="lightbox" data-caption="Nayiee and Linghe" data-gallery="mygallery">
+    <img src="img/gallery/Thumbnail/foto4.jpg" alt="Nayiee and Linghe" class="img-fluid w-100 rounded">
+  </a>
+
+  </div>
+
+  <div class="col mt-3 gallery-item">
+  <a href="img/gallery/ft5.jpg" data-toggle="lightbox" data-caption="Nayiee and Linghe" data-gallery="mygallery">
+    <img src="img/gallery/Thumbnail/foto5.jpg" alt="Nayiee and Linghe" class="img-fluid w-100 rounded">
+  </a>
+
+  </div>
+
+  <div class="col mt-3 gallery-item">
+  <a href="img/gallery/ft6.jpg" data-toggle="lightbox" data-caption="Nayiee and Linghe" data-gallery="mygallery">
+    <img src="img/gallery/Thumbnail/foto6.jpg" alt="Nayiee and Linghe" class="img-fluid w-100 rounded">
+  </a>
+
+  </div>
+
+  <div class="col mt-3 gallery-item">
+  <a href="img/gallery/ft7.jpg" data-toggle="lightbox" data-caption="Nayiee and Linghe" data-gallery="mygallery">
+    <img src="img/gallery/Thumbnail/foto7.jpg" alt="Nayiee and Linghe" class="img-fluid w-100 rounded">
+  </a>
+  
+  </div>
+
+  <div class="col mt-3 gallery-item">
+  <a href="img/gallery/ft8.jpg" data-toggle="lightbox" data-caption="Nayiee and Linghe" data-gallery="mygallery">
+    <img src="img/gallery/Thumbnail/foto8.jpg" alt="Nayiee and Linghe" class="img-fluid w-100 rounded">
+  </a>
+  
+  </div>
+
+  <div class="col mt-3 gallery-item">
+  <a href="img/gallery/ft9.jpg" data-toggle="lightbox" data-caption="Nayiee and Linghe" data-gallery="mygallery">
+    <img src="img/gallery/Thumbnail/foto9.jpg" alt="Nayiee and Linghe" class="img-fluid w-100 rounded">
+  </a>
+
+  </div>
+
+  <div class="col mt-3 gallery-item">
+  <a href="img/gallery/ft10.jpg" data-toggle="lightbox" data-caption="Nayiee and Linghe" data-gallery="mygallery">
+    <img src="img/gallery/Thumbnail/foto10.jpg" alt="Nayiee and Linghe" class="img-fluid w-100 rounded">
+  </a>
+
+  </div>
+
+  <div class="col mt-3 gallery-item">
+  <a href="img/gallery/ft11.jpg" data-toggle="lightbox" data-caption="Nayiee and Linghe" data-gallery="mygallery">
+    <img src="img/gallery/Thumbnail/foto11.jpg" alt="Nayiee and Linghe" class="img-fluid w-100 rounded">
+  </a>
+
+  </div>
+
+  <div class="col mt-3 gallery-item">
+  <a href="img/gallery/ft12.jpg" data-toggle="lightbox" data-caption="Nayiee and Linghe" data-gallery="mygallery">
+    <img src="img/gallery/Thumbnail/foto12.jpg" alt="Nayiee and Linghe" class="img-fluid w-100 rounded">
+  </a>
+
+  </div>
+  
+</div>
+
+  </div>
+</section>
+
+
+<section id="rsvp" class="rsvp">
+<div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-8 col-10 text-center">
+      <h2>Konfirmasi Kehadiran</h2>
+      <p>Isi form di bawah ini untuk mengkonfirmasi kehadiran Anda.</p>
+      </div>
+    </div>
+
+     <form class="row row-cols-md-auto g-3 align-items-center justify-content-center" 
+        method="POST"
+        action="https://script.google.com/macros/s/AKfycbxNhjGK0QLma4PB_cIaC0MBKvvT68JaSSPeyh0C2mFNaUwSMrrNaf6AZr3eQSrPI4sF6Q/exec"
+        id="my-form">
+        <div class="col-12">
+          <div class="mb-3">
+            <label for="nama" class="form-label">Nama</label>
+            <input type="text" class="form-control" id="nama" name="nama">
+          </div>
+        </div>
+        <div class="col-12">
+          <div class="mb-3">
+            <label for="jumlah" class="form-label">Jumlah</label>
+            <input type="number" class="form-control" id="jumlah" name="jumlah" min="1" max="5" length="1" value="1">
+          </div>
+        </div>
+         <div class="col-12">
+          <div class="mb-3">
+            <label for="status" class="form-label">Konfirmasi</label>
+            <select name="status" id="status" class="form-select">
+              <option selected>Pilih salah satu</option>
+              <option value="Hadir">Hadir</option>
+              <option value="Tidak Hadir">Tidak Hadir</option>
+            </select>
+          </div>
+        </div>
+        <div class="col-12">
+          <div class="mb-3">
+            <label for="komentar" class="form-label">Komentar (Opsional)</label>
+            <textarea class="form-control" id="komentar" name="komentar" rows="3" placeholder="Tulis komentar atau pesan Anda di sini..."></textarea>
+          </div>
+        </div>
+        <div class="col-12" style="margin-top: 35px;">
+          <button class="btn btn-primary">Kirim</button>
+        </div>
+        </form>
+
+        <div id="comments" class="mt-4">
+          <h3>Komentar Tamu</h3>
+          <div id="comments-list"></div>
+        </div>
+    </div>
+    </section>
+
+
+<section id="gifts" class="gifts">
+<div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-8 col-10 text-center">
+          <span>Ungkapan Tanda Kasih</span>
+          <h2>Kirim Hadiah</h2>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam iure perferendis provident ab aliquam nemo.
+          </p>
+        </div>
+      </div>
+
+    <div class="row justify-content-center text-center">
+        <div class="col-md-6">
+          <button class="btn btn-primary btn-lg mb-4" id="btn-lihat-rekening">Beri Hadiah</button>
+          
+          <!-- Card Detail Rekening -->
+          <div class="card" id="gift-detail-card" style="display: none; background-color: rgba(255, 255, 255, 0.1); border-color: rgba(255, 255, 255, 0.3); border-radius: 10px;">
+            <div class="card-body text-white">
+              <h5 class="card-title mb-4">Pilih Rekening Bank</h5>
+              <div id="gift-accounts-display"></div>
+            </div>
+          </div>
+        </div>
+    </div>
+
+
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-8 col-10 text-center">
+          <span>Matur Suksema</span>
+          <p>Merupakan suatu kehormatan dan kebahagiaan bagi kami
+              apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan
+              do'a restu kepada kami.</p>
+          <p>Om Santhi Santhi Santhi Om
+          </p>
+        </div>
+      </div>
+
+</section>
+
+
+
+ <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col text-center">
+          <small class="block">&copy; 2026 LiNa Wedding. All Rights Reserved.</small>
+          <small class="block">Design by <a href="https://www.instagram.com/naraayani._?igsh=MTY1N3Y4NDQ5YmN0YQ%3D%3D&utm_source=qr">@naraayani._</a>.</small>
+
+        
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <div id="audio-container">
+    <audio id="song" loop>
+      <source src="audio/MuzeYang.mp3" type="audio/mp3">
+    </audio>
+
+    <div class="audio-icon-wrapper" style="display: none;">
+      <i class="bi bi-disc"></i>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"
+     integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz" 
+    crossorigin="anonymus"></script>
+
+
+ <script src="https://cdn.jsdelivr.net/npm/bs5-lightbox@1.8.5/dist/index.bundle.min.js"></script>
+
+    <script>
+       simplyCountdown('.simply-countdown', {
+        year: 2026,
+        month: 3,
+        day: 25,
+        hours: 18,
+        minutes: 0,
+        seconds: 0,
+        words: {
+          days: { singular: 'Hari', plural: 'Hari' },
+          hours: { singular: 'Jam', plural: 'Jam' },
+          minutes: { singular: 'Menit', plural: 'Menit' },
+          seconds: { singular: 'Detik', plural: 'Detik' },
+        },
+       });
+    </script>
+     <script>
+    const stickyTop = document.querySelector('.sticky-top');
+    const offcanvas = document.querySelector('.offcanvas');
+    const navLinks = document.querySelectorAll('.navbar-nav .nav-link');
+    const offcanvasInstance = new bootstrap.Offcanvas(offcanvas);
+
+    offcanvas.addEventListener('show.bs.offcanvas', function () {
+      stickyTop.style.overflow = 'visible';
+    });
+
+    offcanvas.addEventListener('hidden.bs.offcanvas', function () {
+      stickyTop.style.overflow = 'hidden';
+    });
+
+    // Tutup offcanvas otomatis saat nav-link diklik
+    navLinks.forEach(link => {
+      link.addEventListener('click', function() {
+        offcanvasInstance.hide();
+      });
+    });
+  </script>
+
+  <script>
+     const rootElement = document.querySelector(":root");
+     const audioIconWrapper = document.querySelector(".audio-icon-wrapper");
+     const audioIcon = document.querySelector('.audio-icon-wrapper i');
+     const song = document.querySelector('#song');
+     let isPlaying = false;
+
+    // Gallery Carousel Variables
+    let currentPhotoIndex = 0;
+    let photos = [];
+    let indicators = [];
+    let autoPlayInterval;
+
+    // Gallery Carousel Functions
+    function showPhoto(index) {
+      if (!photos || photos.length === 0) return;
+      // Remove active class from all photos and indicators
+      photos.forEach(photo => photo.classList.remove('active'));
+      indicators.forEach(indicator => indicator.classList.remove('active'));
+
+      // Add active class to current photo and indicator (guard index)
+      const idx = Math.max(0, Math.min(index, photos.length - 1));
+      photos[idx].classList.add('active');
+      if (indicators[idx]) indicators[idx].classList.add('active');
+    }
+
+    function nextPhoto() {
+      currentPhotoIndex = (currentPhotoIndex + 1) % photos.length;
+      showPhoto(currentPhotoIndex);
+      resetAutoPlay();
+    }
+
+    function prevPhoto() {
+      currentPhotoIndex = (currentPhotoIndex - 1 + photos.length) % photos.length;
+      showPhoto(currentPhotoIndex);
+      resetAutoPlay();
+    }
+
+    function currentPhoto(index) {
+      currentPhotoIndex = index;
+      showPhoto(currentPhotoIndex);
+      resetAutoPlay();
+    }
+
+    function autoPlayPhotos() {
+      autoPlayInterval = setInterval(() => {
+        nextPhoto();
+      }, 5000); // Change photo every 5 seconds
+    }
+
+    function resetAutoPlay() {
+      clearInterval(autoPlayInterval);
+      autoPlayPhotos();
+    }
+
+    // Initialize gallery carousel when DOM fully loaded
+    window.addEventListener('load', function() {
+      photos = Array.from(document.querySelectorAll('.carousel-image'));
+      indicators = Array.from(document.querySelectorAll('.indicator'));
+      showPhoto(0);
+      autoPlayPhotos();
+    });
+
+    function disableScroll(){
+      scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+      scrollLeft = window.pageXOffset || document.documentElement.scrollLeft;
+
+      window.onscroll = function () {
+        window.scrollTo(scrollTop, scrollLeft);
+      }
+   
+      rootElement.style.scrollBehavior = 'auto';
+    }
+
+   function enableScroll() {
+      const heroSection = document.querySelector('.hero');
+      const homeSection = document.querySelector('#home');
+      
+      // Tambahkan class fade-out ke hero
+      heroSection.classList.add('fade-out');
+      
+      // Setelah animasi fade-out selesai (800ms), lakukan scroll smooth
+      setTimeout(() => {
+        // Sembunyikan hero section
+        heroSection.style.display = 'none';
+        
+        // Enable smooth scroll behavior
+        window.onscroll = function () {}
+        rootElement.style.scrollBehavior = 'smooth';
+        
+        // Scroll ke home section
+        homeSection.scrollIntoView({ behavior: 'smooth' });
+        
+        // Set lock untuk mencegah scroll ke atas ke hero
+        window.onscroll = function() {
+          if (window.scrollY < window.innerHeight) {
+            window.scrollTo(0, window.innerHeight);
+          }
+        }
+        
+        playAudio();
+      }, 600);
+    }    
+
+     function playAudio() {
+      audioIconWrapper.style.display = 'flex';
+      const song = document.querySelector('#song');
+      song.currentTime = 0; // Mulai dari awal
+      song.play();
+      song.volume = 0.3;
+      isPlaying = true;
+    }
+
+     audioIconWrapper.onclick = function () {
+      if (isPlaying) {
+        song.pause();
+        audioIcon.classList.remove('bi-disc');
+        audioIcon.classList.add('bi-pause-circle');
+      } else {
+        song.play();
+        audioIcon.classList.add('bi-disc');
+        audioIcon.classList.remove('bi-pause-circle');
+      }
+
+      isPlaying = !isPlaying;
+    }
+
+    //if (!localStorage.getItem('opened')) {
+    //   disableScroll();
+    //}
+    disableScroll();
+  </script>
+
+<script>
+  window.addEventListener("load", function() {
+  const form = document.getElementById('my-form');
+  form.addEventListener("submit", function(e) {
+    e.preventDefault();
+    const data = new FormData(form);
+    const action = e.target.action;
+    fetch(action, {
+      method: 'POST',
+      body: data,
+    })
+    .then(() => {
+      // Simpan komentar ke localStorage
+      const komentar = data.get('komentar');
+      if (komentar) {
+        let comments = JSON.parse(localStorage.getItem('comments')) || [];
+        const nama = data.get('nama') || 'Anonim';
+        comments.push({ nama: nama, komentar: komentar, timestamp: new Date().toLocaleString() });
+        localStorage.setItem('comments', JSON.stringify(comments));
+        displayComments();
+      }
+      alert("Success!");
+      form.reset();
+    })
+  });
+
+  // Fungsi untuk menampilkan komentar
+  function displayComments() {
+    const comments = JSON.parse(localStorage.getItem('comments')) || [];
+    const commentsList = document.getElementById('comments-list');
+    commentsList.innerHTML = '';
+    comments.forEach((comment, index) => {
+      const commentDiv = document.createElement('div');
+      commentDiv.className = 'comment mb-3 p-3 border rounded position-relative';
+      commentDiv.innerHTML = `
+        <div class="comment-content">
+          <strong>${comment.nama}</strong> <small class="text-muted">(${comment.timestamp})</small><br>${comment.komentar}
+        </div>
+        <button class="btn btn-sm delete-comment position-absolute top-0 end-0" data-index="${index}" style="background: none; border: none; color: rgba(255,0,0,0.7); font-size: 1.2rem; line-height: 1;">×</button>
+      `;
+      commentsList.appendChild(commentDiv);
+    });
+
+    // Event listener untuk tombol hapus per komentar
+    document.querySelectorAll('.delete-comment').forEach(btn => {
+      btn.addEventListener('click', function() {
+        const index = this.getAttribute('data-index');
+        deleteComment(index);
+      });
+    });
+  }
+
+  // Fungsi untuk menghapus komentar tertentu
+  function deleteComment(index) {
+    let comments = JSON.parse(localStorage.getItem('comments')) || [];
+    comments.splice(index, 1);
+    localStorage.setItem('comments', JSON.stringify(comments));
+    displayComments();
+  }
+
+  // Event listener untuk tombol hapus semua (cek dulu kalau elemen ada)
+  const clearCommentsBtn = document.getElementById('clear-comments');
+  if (clearCommentsBtn) {
+    clearCommentsBtn.addEventListener('click', function() {
+      if (confirm('Apakah Anda yakin ingin menghapus semua komentar?')) {
+        localStorage.removeItem('comments');
+        displayComments();
+      }
+    });
+  }
+
+  // Load komentar saat halaman dimuat
+  displayComments();
+});
+</script>
+
+  <script>
+    const urlParams = new URLSearchParams(window.location.search);
+    const nama = urlParams.get('n') || '';
+    const pronoun = urlParams.get('p') || 'Bapak/Ibu/Saudara/i';
+    const namaContainer = document.querySelector('.hero h4 span');
+    namaContainer.innerText = `${pronoun} ${nama},`.replace(/ ,$/, ',');
+
+    document.querySelector('#nama').value = nama;
+  </script>
+
+  <script>
+    // Gift copy button functionality
+    (function(){
+      function showTempState(btn) {
+        btn.classList.add('gift-copied');
+        const old = btn.innerText;
+        btn.innerText = 'Tersalin';
+        setTimeout(() => {
+          btn.classList.remove('gift-copied');
+          btn.innerText = old;
+        }, 2000);
+      }
+
+      document.addEventListener('click', function(e) {
+        const copyBtn = e.target.closest('.copy-btn');
+        if (!copyBtn) return;
+        const account = copyBtn.getAttribute('data-account');
+        if (!account) return;
+
+        // copy to clipboard
+        navigator.clipboard?.writeText(account).then(() => {
+          showTempState(copyBtn);
+        }).catch(() => {
+          // fallback: create input
+          const tmp = document.createElement('input');
+          tmp.value = account;
+          document.body.appendChild(tmp);
+          tmp.select();
+          try { document.execCommand('copy'); showTempState(copyBtn); } catch(_) {}
+          document.body.removeChild(tmp);
+        });
+      });
+    })();
+  </script>
+
+  <script>
+    // Gift card handler - show bank accounts in card display
+    (function(){
+      const btnLihatRekening = document.getElementById('btn-lihat-rekening');
+      const giftDetailCard = document.getElementById('gift-detail-card');
+      const accountsDisplay = document.getElementById('gift-accounts-display');
+      
+      if (!btnLihatRekening || !giftDetailCard) return;
+
+      const accounts = [
+        { bank: 'BCA', no: '123456789', owner: 'Atas Nama Pemilik', phone: '08123456789' },
+        { bank: 'MANDIRI', no: '987654321', owner: 'Atas Nama Pemilik', phone: '08987654321' }
+      ];
+
+      btnLihatRekening.addEventListener('click', function(e){
+        e.preventDefault();
+        
+        // Toggle card visibility
+        if (giftDetailCard.style.display === 'none') {
+          giftDetailCard.style.display = 'block';
+          
+          // Generate HTML for all accounts
+          accountsDisplay.innerHTML = accounts.map((acc, idx) => `
+            <div class="gift-account-item mb-3 pb-3" style="${idx < accounts.length - 1 ? 'border-bottom: 1px solid rgba(255,255,255,0.2);' : ''}">
+              <div class="mb-2">
+                <p class="mb-1"><strong style="font-size: 1.1rem;">${acc.bank}</strong></p>
+                <p class="mb-1">Atas Nama: <strong>${acc.owner}</strong></p>
+                <p class="mb-1">No. Rekening: <strong>${acc.no}</strong></p>
+                <p class="mb-2">No. HP: <strong>${acc.phone}</strong></p>
+              </div>
+              <div class="button-group d-flex gap-2 flex-wrap">
+                <button class="btn btn-sm btn-outline-light copy-btn" data-account="${acc.no}" data-type="rekening">Salin Nomor Rekening</button>
+                <button class="btn btn-sm btn-outline-light copy-btn" data-account="${acc.phone}" data-type="phone">Salin No. HP</button>
+              </div>
+            </div>
+          `).join('');
+
+          // Copy button listeners
+          accountsDisplay.querySelectorAll('.copy-btn').forEach(btn => {
+            btn.addEventListener('click', function(e){
+              e.stopPropagation();
+              const account = this.getAttribute('data-account');
+              const type = this.getAttribute('data-type');
+              navigator.clipboard?.writeText(account).then(() => {
+                const oldText = this.textContent;
+                this.textContent = 'Tersalin ✓';
+                this.classList.add('gift-copied');
+                setTimeout(() => {
+                  this.textContent = oldText;
+                  this.classList.remove('gift-copied');
+                }, 2000);
+              }).catch(()=>{});
+            });
+          });
+        } else {
+          giftDetailCard.style.display = 'none';
+        }
+      });
+    })();
+  </script>
+
+
+  </body>
+</html>
